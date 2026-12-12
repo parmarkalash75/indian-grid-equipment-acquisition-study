@@ -1,0 +1,259 @@
+scenario,screen,company_name,score,rank,pool_rank,baseline_rank,rank_change_from_baseline
+A_equal,A,APAR Industries Ltd,42,18,,19,1
+A_equal,A,Advait Energy Transitions Ltd,70,3,3,3,0
+A_equal,A,Bharat Bijlee Ltd,21,25,15,25,0
+A_equal,A,CG Power & Industrial Solutions Ltd,52,12,,13,1
+A_equal,A,Dynamic Cables Ltd,57,10,7,11,1
+A_equal,A,Finolex Cables Ltd,44,15,,18,3
+A_equal,A,GE Vernova T&D India Ltd,68,5,,4,-1
+A_equal,A,Genus Power Infrastructures Ltd,51,13,,8,-5
+A_equal,A,HPL Electric & Power Ltd,35,22,12,22,0
+A_equal,A,Indo Tech Transformers Ltd,58,9,6,9,0
+A_equal,A,KEI Industries Ltd,65,6,,10,4
+A_equal,A,Marsons Ltd,74,2,2,2,0
+A_equal,A,Modern Insulators Ltd,41,19,11,15,-4
+A_equal,A,Modison Ltd,44,16,9,14,-2
+A_equal,A,Paramount Communications Ltd,28,24,14,24,0
+A_equal,A,Polycab India Ltd,70,4,,6,2
+A_equal,A,R R Kabel Ltd,41,20,,20,0
+A_equal,A,Ram Ratna Wires Ltd,43,17,10,17,0
+A_equal,A,Schneider Electric Infrastructure Ltd,37,21,,21,0
+A_equal,A,Shilchar Technologies Ltd,77,1,1,1,0
+A_equal,A,Universal Cables Ltd,34,23,13,23,0
+A_equal,A,V-Marc India Ltd,62,8,5,7,-1
+A_equal,A,Vidya Wires Ltd,49,14,8,16,2
+A_equal,A,Vindhya Telelinks Ltd,21,26,16,26,0
+A_equal,A,Voltamp Transformers Ltd,53,11,,12,1
+A_equal,A,Yash Highvoltage Ltd,63,7,4,5,-2
+B_equal,B,APAR Industries Ltd,67,7,,6,-1
+B_equal,B,Advait Energy Transitions Ltd,57,11,4,11,0
+B_equal,B,Bharat Bijlee Ltd,52,14,6,17,3
+B_equal,B,CG Power & Industrial Solutions Ltd,74,5,,4,-1
+B_equal,B,Dynamic Cables Ltd,45,17,8,15,-2
+B_equal,B,Finolex Cables Ltd,53,13,,14,1
+B_equal,B,GE Vernova T&D India Ltd,83,2,,2,0
+B_equal,B,Genus Power Infrastructures Ltd,10,26,,26,0
+B_equal,B,HPL Electric & Power Ltd,41,19,10,19,0
+B_equal,B,Indo Tech Transformers Ltd,64,8,2,7,-1
+B_equal,B,KEI Industries Ltd,51,15,,13,-2
+B_equal,B,Marsons Ltd,15,25,16,23,-2
+B_equal,B,Modern Insulators Ltd,47,16,7,18,2
+B_equal,B,Modison Ltd,18,22,13,22,0
+B_equal,B,Paramount Communications Ltd,17,23,14,25,2
+B_equal,B,Polycab India Ltd,75,4,,5,1
+B_equal,B,R R Kabel Ltd,69,6,,8,2
+B_equal,B,Ram Ratna Wires Ltd,57,12,5,12,0
+B_equal,B,Schneider Electric Infrastructure Ltd,86,1,,1,0
+B_equal,B,Shilchar Technologies Ltd,77,3,1,3,0
+B_equal,B,Universal Cables Ltd,24,21,12,21,0
+B_equal,B,V-Marc India Ltd,60,9,3,9,0
+B_equal,B,Vidya Wires Ltd,39,20,11,20,0
+B_equal,B,Vindhya Telelinks Ltd,16,24,15,24,0
+B_equal,B,Voltamp Transformers Ltd,60,10,,10,0
+B_equal,B,Yash Highvoltage Ltd,43,18,9,16,-2
+A_growth_tilt,A,APAR Industries Ltd,37.8,18,,19,1
+A_growth_tilt,A,Advait Energy Transitions Ltd,72.4,4,3,3,-1
+A_growth_tilt,A,Bharat Bijlee Ltd,16.2,25,15,25,0
+A_growth_tilt,A,CG Power & Industrial Solutions Ltd,50.0,13,,13,0
+A_growth_tilt,A,Dynamic Cables Ltd,53.4,11,7,11,0
+A_growth_tilt,A,Finolex Cables Ltd,36.0,20,,18,-2
+A_growth_tilt,A,GE Vernova T&D India Ltd,75.2,3,,4,1
+A_growth_tilt,A,Genus Power Infrastructures Ltd,64.2,8,,8,0
+A_growth_tilt,A,HPL Electric & Power Ltd,30.4,24,14,22,-2
+A_growth_tilt,A,Indo Tech Transformers Ltd,58.2,9,6,9,0
+A_growth_tilt,A,KEI Industries Ltd,53.6,10,,10,0
+A_growth_tilt,A,Marsons Ltd,81.8,1,1,2,1
+A_growth_tilt,A,Modern Insulators Ltd,46.8,15,9,15,0
+A_growth_tilt,A,Modison Ltd,52.0,12,8,14,2
+A_growth_tilt,A,Paramount Communications Ltd,36.0,21,12,24,3
+A_growth_tilt,A,Polycab India Ltd,65.2,7,,6,-1
+A_growth_tilt,A,R R Kabel Ltd,37.4,19,,20,1
+A_growth_tilt,A,Ram Ratna Wires Ltd,46.2,16,10,17,1
+A_growth_tilt,A,Schneider Electric Infrastructure Ltd,33.4,22,,21,-1
+A_growth_tilt,A,Shilchar Technologies Ltd,76.0,2,2,1,-1
+A_growth_tilt,A,Universal Cables Ltd,33.4,23,13,23,0
+A_growth_tilt,A,V-Marc India Ltd,66.2,6,5,7,1
+A_growth_tilt,A,Vidya Wires Ltd,43.8,17,11,16,-1
+A_growth_tilt,A,Vindhya Telelinks Ltd,13.8,26,16,26,0
+A_growth_tilt,A,Voltamp Transformers Ltd,49.0,14,,12,-2
+A_growth_tilt,A,Yash Highvoltage Ltd,71.6,5,4,5,0
+A_quality_tilt,A,APAR Industries Ltd,39.8,19,,19,0
+A_quality_tilt,A,Advait Energy Transitions Ltd,71.6,3,3,3,0
+A_quality_tilt,A,Bharat Bijlee Ltd,21.4,26,16,25,-1
+A_quality_tilt,A,CG Power & Industrial Solutions Ltd,53.2,13,,13,0
+A_quality_tilt,A,Dynamic Cables Ltd,56.2,10,7,11,1
+A_quality_tilt,A,Finolex Cables Ltd,42.4,16,,18,2
+A_quality_tilt,A,GE Vernova T&D India Ltd,68.8,5,,4,-1
+A_quality_tilt,A,Genus Power Infrastructures Ltd,54.2,12,,8,-4
+A_quality_tilt,A,HPL Electric & Power Ltd,40.0,18,11,22,4
+A_quality_tilt,A,Indo Tech Transformers Ltd,57.8,9,6,9,0
+A_quality_tilt,A,KEI Industries Ltd,62.4,7,,10,3
+A_quality_tilt,A,Marsons Ltd,73.4,2,2,2,0
+A_quality_tilt,A,Modern Insulators Ltd,41.2,17,10,15,-2
+A_quality_tilt,A,Modison Ltd,46.4,14,8,14,0
+A_quality_tilt,A,Paramount Communications Ltd,23.2,24,14,24,0
+A_quality_tilt,A,Polycab India Ltd,69.2,4,,6,2
+A_quality_tilt,A,R R Kabel Ltd,38.6,21,,20,-1
+A_quality_tilt,A,Ram Ratna Wires Ltd,39.4,20,12,17,-3
+A_quality_tilt,A,Schneider Electric Infrastructure Ltd,38.6,22,,21,-1
+A_quality_tilt,A,Shilchar Technologies Ltd,80.0,1,1,1,0
+A_quality_tilt,A,Universal Cables Ltd,34.6,23,13,23,0
+A_quality_tilt,A,V-Marc India Ltd,60.2,8,5,7,-1
+A_quality_tilt,A,Vidya Wires Ltd,44.2,15,9,16,1
+A_quality_tilt,A,Vindhya Telelinks Ltd,22.2,25,15,26,1
+A_quality_tilt,A,Voltamp Transformers Ltd,55.8,11,,12,1
+A_quality_tilt,A,Yash Highvoltage Ltd,65.2,6,4,5,-1
+B_roic_tilt,B,APAR Industries Ltd,73.8,5,,6,1
+B_roic_tilt,B,Advait Energy Transitions Ltd,60.2,10,4,11,1
+B_roic_tilt,B,Bharat Bijlee Ltd,37.4,18,9,17,-1
+B_roic_tilt,B,CG Power & Industrial Solutions Ltd,76.4,4,,4,0
+B_roic_tilt,B,Dynamic Cables Ltd,47.4,15,7,15,0
+B_roic_tilt,B,Finolex Cables Ltd,46.0,16,,14,-2
+B_roic_tilt,B,GE Vernova T&D India Ltd,86.4,2,,2,0
+B_roic_tilt,B,Genus Power Infrastructures Ltd,14.8,26,,26,0
+B_roic_tilt,B,HPL Electric & Power Ltd,33.8,20,11,19,-1
+B_roic_tilt,B,Indo Tech Transformers Ltd,68.8,7,2,7,0
+B_roic_tilt,B,KEI Industries Ltd,53.6,12,,13,1
+B_roic_tilt,B,Marsons Ltd,22,21,12,23,2
+B_roic_tilt,B,Modern Insulators Ltd,35.0,19,10,18,-1
+B_roic_tilt,B,Modison Ltd,22.0,22,13,22,0
+B_roic_tilt,B,Paramount Communications Ltd,15.8,25,16,25,0
+B_roic_tilt,B,Polycab India Ltd,72.2,6,,5,-1
+B_roic_tilt,B,R R Kabel Ltd,62.8,9,,8,-1
+B_roic_tilt,B,Ram Ratna Wires Ltd,51.4,14,6,12,-2
+B_roic_tilt,B,Schneider Electric Infrastructure Ltd,87.2,1,,1,0
+B_roic_tilt,B,Shilchar Technologies Ltd,81.8,3,1,3,0
+B_roic_tilt,B,Universal Cables Ltd,19.2,23,14,21,-2
+B_roic_tilt,B,V-Marc India Ltd,63.4,8,3,9,1
+B_roic_tilt,B,Vidya Wires Ltd,41.2,17,8,20,3
+B_roic_tilt,B,Vindhya Telelinks Ltd,16.2,24,15,24,0
+B_roic_tilt,B,Voltamp Transformers Ltd,59.0,11,,10,-1
+B_roic_tilt,B,Yash Highvoltage Ltd,52.2,13,5,16,3
+B_cash_tilt,B,APAR Industries Ltd,65.0,8,,6,-2
+B_cash_tilt,B,Advait Energy Transitions Ltd,53.8,11,4,11,0
+B_cash_tilt,B,Bharat Bijlee Ltd,52.6,13,6,17,4
+B_cash_tilt,B,CG Power & Industrial Solutions Ltd,73.2,5,,4,-1
+B_cash_tilt,B,Dynamic Cables Ltd,45.0,17,8,15,-2
+B_cash_tilt,B,Finolex Cables Ltd,51.6,14,,14,0
+B_cash_tilt,B,GE Vernova T&D India Ltd,86.4,2,,2,0
+B_cash_tilt,B,Genus Power Infrastructures Ltd,9.6,26,,26,0
+B_cash_tilt,B,HPL Electric & Power Ltd,43.8,18,9,19,1
+B_cash_tilt,B,Indo Tech Transformers Ltd,66.4,7,2,7,0
+B_cash_tilt,B,KEI Industries Ltd,50,16,,13,-3
+B_cash_tilt,B,Marsons Ltd,16,24,15,23,-1
+B_cash_tilt,B,Modern Insulators Ltd,50.2,15,7,18,3
+B_cash_tilt,B,Modison Ltd,18.0,22,13,22,0
+B_cash_tilt,B,Paramount Communications Ltd,15.4,25,16,25,0
+B_cash_tilt,B,Polycab India Ltd,76.6,4,,5,1
+B_cash_tilt,B,R R Kabel Ltd,68.4,6,,8,2
+B_cash_tilt,B,Ram Ratna Wires Ltd,53.8,12,5,12,0
+B_cash_tilt,B,Schneider Electric Infrastructure Ltd,87.2,1,,1,0
+B_cash_tilt,B,Shilchar Technologies Ltd,79.8,3,1,3,0
+B_cash_tilt,B,Universal Cables Ltd,24.4,21,12,21,0
+B_cash_tilt,B,V-Marc India Ltd,58.6,10,3,9,-1
+B_cash_tilt,B,Vidya Wires Ltd,35.6,20,11,20,0
+B_cash_tilt,B,Vindhya Telelinks Ltd,16.6,23,14,24,1
+B_cash_tilt,B,Voltamp Transformers Ltd,61.8,9,,10,1
+B_cash_tilt,B,Yash Highvoltage Ltd,40.2,19,10,16,-3
+B_no_ocf,B,APAR Industries Ltd,77.75,5,,6,1
+B_no_ocf,B,Advait Energy Transitions Ltd,64.25,8,3,11,3
+B_no_ocf,B,Bharat Bijlee Ltd,35.25,18,9,17,-1
+B_no_ocf,B,CG Power & Industrial Solutions Ltd,79.50,4,,4,0
+B_no_ocf,B,Dynamic Cables Ltd,49.75,14,6,15,1
+B_no_ocf,B,Finolex Cables Ltd,49.00,16,,14,-2
+B_no_ocf,B,GE Vernova T&D India Ltd,83.00,2,,2,0
+B_no_ocf,B,Genus Power Infrastructures Ltd,14.25,26,,26,0
+B_no_ocf,B,HPL Electric & Power Ltd,28.50,20,11,19,-1
+B_no_ocf,B,Indo Tech Transformers Ltd,67.50,7,2,7,0
+B_no_ocf,B,KEI Industries Ltd,53.75,12,,13,1
+B_no_ocf,B,Marsons Ltd,23.75,21,12,23,2
+B_no_ocf,B,Modern Insulators Ltd,35.25,19,10,18,-1
+B_no_ocf,B,Modison Ltd,23.00,22,13,22,0
+B_no_ocf,B,Paramount Communications Ltd,15.50,25,16,25,0
+B_no_ocf,B,Polycab India Ltd,69.00,6,,5,-1
+B_no_ocf,B,R R Kabel Ltd,60.00,11,,8,-3
+B_no_ocf,B,Ram Ratna Wires Ltd,49.75,15,7,12,-3
+B_no_ocf,B,Schneider Electric Infrastructure Ltd,86.00,1,,1,0
+B_no_ocf,B,Shilchar Technologies Ltd,82.00,3,1,3,0
+B_no_ocf,B,Universal Cables Ltd,17.25,24,15,21,-3
+B_no_ocf,B,V-Marc India Ltd,63.25,9,4,9,0
+B_no_ocf,B,Vidya Wires Ltd,43.00,17,8,20,3
+B_no_ocf,B,Vindhya Telelinks Ltd,17.50,23,14,24,1
+B_no_ocf,B,Voltamp Transformers Ltd,60.50,10,,10,0
+B_no_ocf,B,Yash Highvoltage Ltd,51.75,13,5,16,3
+B_without_GE,B,APAR Industries Ltd,71.45833333333333333333333333,5,,6,1
+B_without_GE,B,Advait Energy Transitions Ltd,58.54166666666666666666666666,10,4,11,1
+B_without_GE,B,Bharat Bijlee Ltd,46.04166666666666666666666666,16,8,17,1
+B_without_GE,B,CG Power & Industrial Solutions Ltd,77.08333333333333333333333334,3,,4,1
+B_without_GE,B,Dynamic Cables Ltd,47.29166666666666666666666667,14,6,15,1
+B_without_GE,B,Finolex Cables Ltd,50.00000000000000000000000000,13,,14,1
+B_without_GE,B,Genus Power Infrastructures Ltd,12.70833333333333333333333333,25,,26,1
+B_without_GE,B,HPL Electric & Power Ltd,40.41666666666666666666666667,18,10,19,1
+B_without_GE,B,Indo Tech Transformers Ltd,70.41666666666666666666666667,6,2,7,1
+B_without_GE,B,KEI Industries Ltd,53.12500000000000000000000001,12,,13,1
+B_without_GE,B,Marsons Ltd,19.79166666666666666666666666,22,14,23,1
+B_without_GE,B,Modern Insulators Ltd,44.37500000000000000000000000,17,9,18,1
+B_without_GE,B,Modison Ltd,20.83333333333333333333333334,21,13,22,1
+B_without_GE,B,Paramount Communications Ltd,15.41666666666666666666666667,24,16,25,1
+B_without_GE,B,Polycab India Ltd,76.66666666666666666666666667,4,,5,1
+B_without_GE,B,R R Kabel Ltd,67.50000000000000000000000000,7,,8,1
+B_without_GE,B,Ram Ratna Wires Ltd,53.95833333333333333333333333,11,5,12,1
+B_without_GE,B,Schneider Electric Infrastructure Ltd,90.00000000000000000000000000,1,,1,0
+B_without_GE,B,Shilchar Technologies Ltd,83.33333333333333333333333333,2,1,3,1
+B_without_GE,B,Universal Cables Ltd,22.70833333333333333333333334,20,12,21,1
+B_without_GE,B,V-Marc India Ltd,62.70833333333333333333333333,8,3,9,1
+B_without_GE,B,Vidya Wires Ltd,39.16666666666666666666666667,19,11,20,1
+B_without_GE,B,Vindhya Telelinks Ltd,17.08333333333333333333333333,23,15,24,1
+B_without_GE,B,Voltamp Transformers Ltd,62.08333333333333333333333333,9,,10,1
+B_without_GE,B,Yash Highvoltage Ltd,47.29166666666666666666666666,15,7,16,1
+A_without_Marsons,A,APAR Industries Ltd,39.58333333333333333333333333,17,,19,2
+A_without_Marsons,A,Advait Energy Transitions Ltd,74.16666666666666666666666667,2,2,3,1
+A_without_Marsons,A,Bharat Bijlee Ltd,18.75000000000000000000000001,24,14,25,1
+A_without_Marsons,A,CG Power & Industrial Solutions Ltd,52.91666666666666666666666667,12,,13,1
+A_without_Marsons,A,Dynamic Cables Ltd,56.25000000000000000000000000,10,6,11,1
+A_without_Marsons,A,Finolex Cables Ltd,39.16666666666666666666666667,18,,18,0
+A_without_Marsons,A,GE Vernova T&D India Ltd,72.91666666666666666666666667,3,,4,1
+A_without_Marsons,A,Genus Power Infrastructures Ltd,60.41666666666666666666666666,7,,8,1
+A_without_Marsons,A,HPL Electric & Power Ltd,35.83333333333333333333333334,21,11,22,1
+A_without_Marsons,A,Indo Tech Transformers Ltd,59.58333333333333333333333333,8,5,9,1
+A_without_Marsons,A,KEI Industries Ltd,58.75,9,,10,1
+A_without_Marsons,A,Modern Insulators Ltd,45.83333333333333333333333333,14,8,15,1
+A_without_Marsons,A,Modison Ltd,51.25000000000000000000000000,13,7,14,1
+A_without_Marsons,A,Paramount Communications Ltd,30.83333333333333333333333333,23,13,24,1
+A_without_Marsons,A,Polycab India Ltd,69.16666666666666666666666667,5,,6,1
+A_without_Marsons,A,R R Kabel Ltd,38.75000000000000000000000000,19,,20,1
+A_without_Marsons,A,Ram Ratna Wires Ltd,43.7500000000000000000000000,16,10,17,1
+A_without_Marsons,A,Schneider Electric Infrastructure Ltd,36.66666666666666666666666667,20,,21,1
+A_without_Marsons,A,Shilchar Technologies Ltd,79.16666666666666666666666666,1,1,1,0
+A_without_Marsons,A,Universal Cables Ltd,34.58333333333333333333333333,22,12,23,1
+A_without_Marsons,A,V-Marc India Ltd,65.00000000000000000000000000,6,4,7,1
+A_without_Marsons,A,Vidya Wires Ltd,45.0000000000000000000000000,15,9,16,1
+A_without_Marsons,A,Vindhya Telelinks Ltd,17.91666666666666666666666667,25,15,26,1
+A_without_Marsons,A,Voltamp Transformers Ltd,53.75000000000000000000000000,11,,12,1
+A_without_Marsons,A,Yash Highvoltage Ltd,70.00000000000000000000000000,4,3,5,1
+A_net_cash_floor,A,APAR Industries Ltd,38.8,18,,19,1
+A_net_cash_floor,A,Advait Energy Transitions Ltd,72.0,3,3,3,0
+A_net_cash_floor,A,Bharat Bijlee Ltd,18.8,25,15,25,0
+A_net_cash_floor,A,CG Power & Industrial Solutions Ltd,54.8,10,,13,3
+A_net_cash_floor,A,Dynamic Cables Ltd,54.8,11,7,11,0
+A_net_cash_floor,A,Finolex Cables Ltd,38.4,19,,18,-1
+A_net_cash_floor,A,GE Vernova T&D India Ltd,69.6,4,,4,0
+A_net_cash_floor,A,Genus Power Infrastructures Ltd,59.2,8,,8,0
+A_net_cash_floor,A,HPL Electric & Power Ltd,35.2,22,12,22,0
+A_net_cash_floor,A,Indo Tech Transformers Ltd,56.4,9,6,9,0
+A_net_cash_floor,A,KEI Industries Ltd,54.8,12,,10,-2
+A_net_cash_floor,A,Marsons Ltd,78.4,2,2,2,0
+A_net_cash_floor,A,Modern Insulators Ltd,44.0,15,9,15,0
+A_net_cash_floor,A,Modison Ltd,49.2,14,8,14,0
+A_net_cash_floor,A,Paramount Communications Ltd,29.6,24,14,24,0
+A_net_cash_floor,A,Polycab India Ltd,69.6,5,,6,1
+A_net_cash_floor,A,R R Kabel Ltd,38.0,20,,20,0
+A_net_cash_floor,A,Ram Ratna Wires Ltd,42.8,17,11,17,0
+A_net_cash_floor,A,Schneider Electric Infrastructure Ltd,36.0,21,,21,0
+A_net_cash_floor,A,Shilchar Technologies Ltd,79.6,1,1,1,0
+A_net_cash_floor,A,Universal Cables Ltd,34.0,23,13,23,0
+A_net_cash_floor,A,V-Marc India Ltd,63.2,7,5,7,0
+A_net_cash_floor,A,Vidya Wires Ltd,44.0,16,10,16,0
+A_net_cash_floor,A,Vindhya Telelinks Ltd,18.0,26,16,26,0
+A_net_cash_floor,A,Voltamp Transformers Ltd,52.4,13,,12,-1
+A_net_cash_floor,A,Yash Highvoltage Ltd,68.4,6,4,5,-1

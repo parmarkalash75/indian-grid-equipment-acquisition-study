@@ -1,0 +1,4 @@
+company_name,screen_a_excluded,screen_b_excluded,exclusion_code,decision_id,reentry_condition
+Transformers & Rectifiers (India) Ltd,TRUE,TRUE,DATA_QUALITY_UNRESOLVED,012,Authoritative reconciliation of material FY23-FY25 standalone disclosure conflicts
+Diamond Power Infrastructure Ltd,TRUE,TRUE,STRUCTURAL_DISCONTINUITY,013,Reviewer approval after a sufficiently comparable continuous post-restructuring history and capital structure are verified
+Quality Power Electrical Equipments Ltd,TRUE,TRUE,INSUFFICIENT_COMPARABLE_HISTORY,013,Reviewer approval after earlier standalone history and FY25 capex classification are reconciled for multi-year screening

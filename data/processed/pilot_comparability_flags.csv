@@ -1,0 +1,26 @@
+company_name,financial_year,scope_basis,exceptional_item_flag,exceptional_item_amount_cr,discontinued_operations_flag,segment_mix_flag,accounting_transition_flag,restated_history_flag,ebitda_adjustment_cr,adjustment_reason,tax_etr_comparability_flag,tax_etr_exclusion_reason,roic_adjustment_review_flag,roic_adjustment_review_note,comparability_note
+Bharat Bijlee Ltd,FY22,Audited standalone company-level,FALSE,,FALSE,TRUE,FALSE,FALSE,,,TRUE,,FALSE,,Total-company figures include Power Systems and Industrial Systems; no segment allocation is applied.
+Bharat Bijlee Ltd,FY23,Audited standalone company-level,FALSE,,FALSE,TRUE,FALSE,FALSE,,,TRUE,,FALSE,,Total-company figures include Power Systems and Industrial Systems; no segment allocation is applied.
+Bharat Bijlee Ltd,FY24,Audited standalone company-level,FALSE,,FALSE,TRUE,FALSE,FALSE,,,TRUE,,FALSE,,Total-company figures include Power Systems and Industrial Systems; no segment allocation is applied.
+Bharat Bijlee Ltd,FY25,Audited standalone company-level,FALSE,,FALSE,TRUE,FALSE,FALSE,,,TRUE,,FALSE,,Total-company figures include Power Systems and Industrial Systems; no segment allocation is applied.
+Bharat Bijlee Ltd,FY26,Audited standalone company-level,FALSE,,FALSE,TRUE,FALSE,FALSE,,,TRUE,,FALSE,,Total-company figures include Power Systems and Industrial Systems; no segment allocation is applied.
+Dynamic Cables Ltd,FY22,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Dynamic Cables Ltd,FY23,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Dynamic Cables Ltd,FY24,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Dynamic Cables Ltd,FY25,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Dynamic Cables Ltd,FY26,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Genus Power Infrastructures Ltd,FY22,Audited standalone company-level,FALSE,,UNCERTAIN,FALSE,FALSE,FALSE,,,FALSE,Discontinued-operation tax comparability remains unresolved for broad-screening ETR selection.,FALSE,,"Discontinued-operation history is a known comparability issue, but exact year applicability is not documented in the current repository methodology; requires mentoring-chat review."
+Genus Power Infrastructures Ltd,FY23,Audited standalone company-level,FALSE,,UNCERTAIN,FALSE,FALSE,FALSE,,,FALSE,Discontinued-operation tax comparability remains unresolved for broad-screening ETR selection.,FALSE,,"Discontinued-operation history is a known comparability issue, but exact year applicability is not documented in the current repository methodology; requires mentoring-chat review."
+Genus Power Infrastructures Ltd,FY24,Audited standalone company-level,FALSE,,UNCERTAIN,FALSE,FALSE,FALSE,,,FALSE,Discontinued-operation tax comparability remains unresolved for broad-screening ETR selection.,FALSE,,"Discontinued-operation history is a known comparability issue, but exact year applicability is not documented in the current repository methodology; requires mentoring-chat review."
+Genus Power Infrastructures Ltd,FY25,Audited standalone company-level,FALSE,,UNCERTAIN,FALSE,FALSE,FALSE,,,FALSE,Discontinued-operation tax comparability remains unresolved for broad-screening ETR selection.,FALSE,,"Discontinued-operation history is a known comparability issue, but exact year applicability is not documented in the current repository methodology; requires mentoring-chat review."
+Genus Power Infrastructures Ltd,FY26,Audited standalone company-level,FALSE,,UNCERTAIN,FALSE,FALSE,FALSE,,,FALSE,Discontinued-operation tax comparability remains unresolved for broad-screening ETR selection.,FALSE,,"Discontinued-operation history is a known comparability issue, but exact year applicability is not documented in the current repository methodology; requires mentoring-chat review."
+Shilchar Technologies Ltd,FY22,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Shilchar Technologies Ltd,FY23,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Shilchar Technologies Ltd,FY24,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Shilchar Technologies Ltd,FY25,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Shilchar Technologies Ltd,FY26,Audited standalone company-level,FALSE,,FALSE,FALSE,FALSE,FALSE,,,TRUE,,FALSE,,
+Yash Highvoltage Ltd,FY22,IPO-restated standalone company-level,FALSE,,FALSE,FALSE,FALSE,TRUE,,,TRUE,,FALSE,,Uses IPO/RHP restated historical financial information.
+Yash Highvoltage Ltd,FY23,IPO-restated standalone company-level,FALSE,,FALSE,FALSE,FALSE,TRUE,,,TRUE,,FALSE,,Uses IPO/RHP restated historical financial information.
+Yash Highvoltage Ltd,FY24,IPO-restated standalone company-level,FALSE,,FALSE,FALSE,FALSE,TRUE,,,TRUE,,FALSE,,Uses IPO/RHP restated historical financial information.
+Yash Highvoltage Ltd,FY25,Ind AS-restated standalone comparative,FALSE,,FALSE,FALSE,TRUE,TRUE,,,TRUE,,FALSE,,FY25 is the Ind AS-restated comparative published in the FY26 annual report.
+Yash Highvoltage Ltd,FY26,Audited standalone Ind AS,TRUE,2.10,FALSE,FALSE,TRUE,FALSE,,Exceptional item flagged; no EBITDA add-back approved.,TRUE,,FALSE,,Reported INR 2.10 crore cyber-fraud exceptional charge remains embedded in raw EBITDA.
