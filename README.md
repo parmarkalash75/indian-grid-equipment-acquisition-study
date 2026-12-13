@@ -138,6 +138,10 @@ docs/
 - Nothing here shows seller willingness, financing or an available block of shares.
 - Third-party reports are linked rather than redistributed. Market prices are dated and are not live quotes.
 
+## Licence
+
+Code and the author's own text, charts and models: MIT (see `LICENSE`). Company filings and third-party reports are linked, not redistributed.
+
 ## Author
 
 Kalash Singh Parmar
